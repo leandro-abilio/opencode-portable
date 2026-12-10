@@ -1,0 +1,11 @@
+# Binário baixado pelo instalar.ps1 (263 MB, acima do limite do GitHub)
+bin/
+*.exe
+
+# Dados locais: credenciais, sessões, cache, estado e temporários
+config/
+data/
+cache/
+state/
+tmp/
+bin/opencode.exe
